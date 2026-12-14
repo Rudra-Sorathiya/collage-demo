@@ -1,5 +1,6 @@
 # collage-demo
+
 my first github repository
 <br>
-author - rudra sorathiya
+author - rudra sorathiya(royal)
 </br>
